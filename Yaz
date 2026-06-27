@@ -1,0 +1,85 @@
+#%%
+#Stringerlar
+a = "Yağmur"
+b = "Gökgürültüsü"
+print(a + " " + b)
+print(a[0])
+print(a[-3])
+print(a[-1])
+print(a[0:5])
+print(a[::-1])
+print(a.upper())
+print(a.lower())
+print(a.capitalize())
+print(a.startswith("Y"))
+print(a.endswith("R"))
+print(len(a + b))
+print("Benim sloganım {} ve {}'dür...".format(a,b))
+print(f"Benim en sevdiğim ikili {a} ve {b}'dür...")
+# %%
+# Sayılar
+print(abs(-65.7))
+print(type(5))
+print(type(7.82))
+print(type(33/23))
+print(7 + 28)
+print(22/7)
+print(round(28.78326342))
+print(round(28.78326342,4))
+x = 28.78326342
+print(round(x,2))
+print(34**2)
+print(135//7)
+print(135/7)
+sayi = 4
+sayi2 = 13
+sayi3 = 26/2
+print(sayi < sayi2)
+print(sayi == sayi2)
+print(sayi != sayi2)
+print(sayi <= sayi2)
+print(sayi2 == sayi3)
+
+k = 1
+l = 2
+k = 3
+print(l)
+print(k)
+
+s1 = "45"
+s2 = 45
+s3 = int(s1)
+print(s1 == s2)
+print(s3 == s2)
+s4 = int(73.7)
+print(s4)
+m1 = 56.93
+print(int(m1))
+m2 = round(5903.342)
+print(int(m2))
+print(m2)
+
+
+c1 = 93.4
+c2 = str(c1)
+c3 = round(c1)
+print(c2)
+print(type(c1))
+print(type(c2))
+print(type(c3))
+
+i = 4
+i = i + 2
+print(i)
+i1 = 5
+i1 *= 4
+print(i1)
+i1 = 5
+i1 **= 4
+print(i1)
+i1 = 5
+i1 //= 4
+print(i1)
+i1 = 5
+i1 /= 4
+print(i1)
